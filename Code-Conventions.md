@@ -198,9 +198,24 @@ switch (c) {
 
     case value2:
         expr2;
-        break;
+        // При необходимости "проваливания" необходимо явно указать это следующим комментарием
+        // no break!
 
     default:
         expr;
+        // Не стоит опускать break даже для default ветки
         break;
 }
+
+try {
+    expr;
+    return 0; // не вернет 0, переходит к блоку finally
+} catch (Exception e) {
+    showError();
+} finally {
+    doSomethingElse();
+    // При необходимости указания return в блоке finally нужно учитывать, каким образом он работает
+    // и указать в комментарии его особенность.
+    return 5; // метод всегда возвращает 5
+}
+
