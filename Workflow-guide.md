@@ -25,18 +25,30 @@
 
 Для просмотра списка своих задач нужно зайти на вкладку *Issues*, выбрать *Filter* > *Everything assigned to you*.
 
+![view-tasks](https://cloud.githubusercontent.com/assets/14141957/21720943/e84bef98-d436-11e6-9098-e8cf2bccf186.jpg)
+
 Среди них в первую очередь стоит уделить внимание *Pull Request*-ам.  
 Если *Pull Request*-ов нет - можно выбрать любую задачу:
 
-1. Открыть *Issue*
+1. Открыть *Issue*  
+   ![read-task](https://cloud.githubusercontent.com/assets/14141957/21720938/e835cdda-d436-11e6-8323-be117f1b5174.jpg)
 2. Прочитать подробное описание задачи (при его наличии).
-3. Перейти в *Projects* и переместить карточку в *In Progress*.
-4. В git клиенте создать ветку с названием `issues/issue-НомерIssue`. Номер Issue можно узнать из карточки на вкладке *Projects* или из *Issue*: он указан после символа `#`.
-5. Запушить изменения.
-6. Создать *Pull Request*.
-7. Переместить карточку на вкладке *Projects* в *Code Review*.
+3. Перейти в *Projects* и переместить карточку в *In Progress*.  
+   ![move-in-progress](https://cloud.githubusercontent.com/assets/14141957/21720932/e8184436-d436-11e6-9eab-8a6a87ee5c30.jpg)  
+   Если карточка ранее не была создана, необходимо создать ее:  
+   ![add-card](https://cloud.githubusercontent.com/assets/14141957/21720941/e84b28a6-d436-11e6-8acd-49ceb46d771c.jpg)
+   ![add-card-if-not-exist](https://cloud.githubusercontent.com/assets/14141957/21720942/e84ba466-d436-11e6-9599-3074f657b405.jpg)
+4. В git клиенте создать ветку с названием `issues/issue-НомерIssue`. Номер Issue можно узнать из карточки на вкладке *Projects* или из *Issue*: он указан после символа `#`.  
+   ![create-branch](https://cloud.githubusercontent.com/assets/14141957/21720925/e7fd9d3e-d436-11e6-8d60-707c20d9ca4f.jpg)
+5. Запушить изменения.  
+   ![push](https://cloud.githubusercontent.com/assets/14141957/21720934/e82dc45a-d436-11e6-9d61-95996ec81c5f.jpg)
+6. Создать *Pull Request*.  
+   ![new-pr](https://cloud.githubusercontent.com/assets/14141957/21720933/e828cfe0-d436-11e6-9cf4-adf9cbfe194e.jpg)
+7. Переместить карточку на вкладке *Projects* в *Code Review*.  
+   ![move-to-code-review](https://cloud.githubusercontent.com/assets/14141957/21720931/e8183c52-d436-11e6-9cb3-6e01e7ac37ed.jpg)
 
-При наличии решенных *Issue* в *Code Review* - удалить их карточки.
+При наличии решенных *Issue* в *Code Review* - удалить их карточки.  
+![remove-from-project](https://cloud.githubusercontent.com/assets/14141957/21720935/e830f652-d436-11e6-97ac-17e9c892d065.jpg)
 
 При отсутствии задач можно зайти на вкладку *Projects*, выбрать задачу из списка *Backlog*, назначить ее на себя и перенести в *In Progress* или *TODO*.
 
