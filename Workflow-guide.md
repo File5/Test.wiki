@@ -48,7 +48,7 @@
 6. Создать *Pull Request*.  
    ![new-pr](https://cloud.githubusercontent.com/assets/14141957/21720933/e828cfe0-d436-11e6-9cf4-adf9cbfe194e.jpg)
    ![title-and-desc](https://cloud.githubusercontent.com/assets/14141957/21720940/e8473174-d436-11e6-9ec1-a2b0381dcb06.jpg)
-7. Убедиться в том, что тесты на Continuous Integration сервере **пройдены без ошибок**.  
+7. Убедиться в том, что тесты на *Continuous Integration* сервере **пройдены без ошибок**.  
    ![tests-pass](https://cloud.githubusercontent.com/assets/14141957/21720939/e84254c4-d436-11e6-9411-325758a8e79d.jpg)
 8. Переназначить *Pull Request* на другого участника.  
    ![assign-pr](https://cloud.githubusercontent.com/assets/14141957/21720945/e8603516-d436-11e6-92dd-851d5f84812a.jpg)
@@ -81,7 +81,7 @@
    ![comment-pr](https://cloud.githubusercontent.com/assets/14141957/21720921/e7f51254-d436-11e6-88b8-f7e189728a10.jpg)
 4. После завершения review, нажать *Review changes*. Далее *Comment* - простое комментирование, не влияет на *Pull Request*; *Approve* - одобрение изменений, разрешает merge; *Request changes* - запрос изменений, запрещает merge.  
    ![approve-pr](https://cloud.githubusercontent.com/assets/14141957/21720944/e850dbc0-d436-11e6-962d-e202e6ff6b0c.jpg)
-5. Если merge разрешен и тесты на Continuous Integration сервере **пройдены без ошибок** - нажать *Merge pull request*, *Confirm merge*, *Delete branch*.  
+5. Если merge разрешен и тесты на *Continuous Integration* сервере **пройдены без ошибок** - нажать *Merge pull request*, *Confirm merge*, *Delete branch*.  
    ![merge-pr](https://cloud.githubusercontent.com/assets/14141957/21720930/e815abf4-d436-11e6-8626-d6e9d6fecaa6.jpg)
    ![confirm-merge-pr](https://cloud.githubusercontent.com/assets/14141957/21720923/e7fa2140-d436-11e6-9af8-48b53dd79a1c.jpg)
    ![delete-branch](https://cloud.githubusercontent.com/assets/14141957/21720926/e7fe766e-d436-11e6-9a45-36ec14d328cf.jpg)
@@ -89,7 +89,7 @@
 
 ## Исправление Pull Request-ов
 
-Если *Pull Request* был возвращен или тесты на Continuous Integration сервере не пройдены - значит требуется доработка *Pull Request*-а.  
+Если *Pull Request* был возвращен или тесты на *Continuous Integration* сервере не пройдены - значит требуется доработка *Pull Request*-а.  
 *На скриншоте показаны не прошедшие тесты.*  
 ![tests-failed](https://cloud.githubusercontent.com/assets/14141957/21720937/e831e544-d436-11e6-8046-c40359f7a018.jpg)
 
@@ -97,7 +97,7 @@
 2. Допушить изменения в существующую ветку. Тесты на *Continuous Integration* сервере запускаются автоматически.  
    ![commit-fix-tests](https://cloud.githubusercontent.com/assets/14141957/21720922/e7f9a0c6-d436-11e6-8c6d-65914495d1d6.jpg)
    ![sync](https://cloud.githubusercontent.com/assets/14141957/21720936/e831e5f8-d436-11e6-8b24-33210c0fd2f4.jpg)
-3. Убедиться в том, что тесты на Continuous Integration сервере **пройдены без ошибок**.  
+3. Убедиться в том, что тесты на *Continuous Integration* сервере **пройдены без ошибок**.  
    ![tests-pass](https://cloud.githubusercontent.com/assets/14141957/21720939/e84254c4-d436-11e6-9411-325758a8e79d.jpg)
 4. Переназначить *Pull Request* на review.  
    ![assign-pr](https://cloud.githubusercontent.com/assets/14141957/21720945/e8603516-d436-11e6-92dd-851d5f84812a.jpg)
