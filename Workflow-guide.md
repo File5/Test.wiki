@@ -87,8 +87,15 @@
 
 ## Исправление Pull Request-ов
 
-Если *Pull Request* был возвращен - значит он требует доработки:
+Если *Pull Request* был возвращен или тесты на Continuous Integration сервере не пройдены - значит требуется доработка *Pull Request*-а.  
+*На скриншоте показаны не прошедшие тесты.*  
+![tests-failed](https://cloud.githubusercontent.com/assets/14141957/21720937/e831e544-d436-11e6-8046-c40359f7a018.jpg)
 
 1. Прочитать комментарии к *Pull Request*-у
-2. Допушить изменения в существующую ветку.
-3. Переназначить *Pull Request* на review.
+2. Допушить изменения в существующую ветку.  
+   ![commit-fix-tests](https://cloud.githubusercontent.com/assets/14141957/21720922/e7f9a0c6-d436-11e6-8c6d-65914495d1d6.jpg)
+   ![sync](https://cloud.githubusercontent.com/assets/14141957/21720936/e831e5f8-d436-11e6-8b24-33210c0fd2f4.jpg)
+3. Убедиться в том, что тесты на Continuous Integration сервере **пройдены без ошибок**.  
+   ![tests-pass](https://cloud.githubusercontent.com/assets/14141957/21720939/e84254c4-d436-11e6-9411-325758a8e79d.jpg)
+4. Переназначить *Pull Request* на review.  
+   ![assign-pr](https://cloud.githubusercontent.com/assets/14141957/21720945/e8603516-d436-11e6-92dd-851d5f84812a.jpg)
