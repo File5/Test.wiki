@@ -79,7 +79,7 @@
    ![comment-pr](https://cloud.githubusercontent.com/assets/14141957/21720921/e7f51254-d436-11e6-88b8-f7e189728a10.jpg)
 4. После завершения review, нажать *Review changes*. Далее *Comment* - простое комментирование, не влияет на *Pull Request*; *Approve* - одобрение изменений, разрешает merge; *Request changes* - запрос изменений, запрещает merge.  
    ![approve-pr](https://cloud.githubusercontent.com/assets/14141957/21720944/e850dbc0-d436-11e6-962d-e202e6ff6b0c.jpg)
-5. Если merge разрешен - нажать *Merge pull request*, *Confirm merge*, *Delete branch*.  
+5. Если merge разрешен и тесты на Continuous Integration сервере **пройдены без ошибок** - нажать *Merge pull request*, *Confirm merge*, *Delete branch*.  
    ![merge-pr](https://cloud.githubusercontent.com/assets/14141957/21720930/e815abf4-d436-11e6-8626-d6e9d6fecaa6.jpg)
    ![confirm-merge-pr](https://cloud.githubusercontent.com/assets/14141957/21720923/e7fa2140-d436-11e6-9af8-48b53dd79a1c.jpg)
    ![delete-branch](https://cloud.githubusercontent.com/assets/14141957/21720926/e7fe766e-d436-11e6-9a45-36ec14d328cf.jpg)
