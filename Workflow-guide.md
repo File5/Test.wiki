@@ -36,8 +36,8 @@
 3. Перейти в *Projects* и переместить карточку в *In Progress*.  
    ![move-in-progress](https://cloud.githubusercontent.com/assets/14141957/21720932/e8184436-d436-11e6-9eab-8a6a87ee5c30.jpg)  
    Если карточка ранее не была создана, необходимо создать ее:  
-   ![add-card](https://cloud.githubusercontent.com/assets/14141957/21720941/e84b28a6-d436-11e6-8acd-49ceb46d771c.jpg)
    ![add-card-if-not-exist](https://cloud.githubusercontent.com/assets/14141957/21720942/e84ba466-d436-11e6-9599-3074f657b405.jpg)
+   ![add-card](https://cloud.githubusercontent.com/assets/14141957/21720941/e84b28a6-d436-11e6-8acd-49ceb46d771c.jpg)
 4. В git клиенте создать ветку с названием `issues/issue-НомерIssue`. Номер Issue можно узнать из карточки на вкладке *Projects* или из *Issue*: он указан после символа `#`.  
    ![create-branch](https://cloud.githubusercontent.com/assets/14141957/21720925/e7fd9d3e-d436-11e6-8d60-707c20d9ca4f.jpg)
 5. Запушить изменения.  
