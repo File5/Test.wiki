@@ -71,11 +71,18 @@
 
 ## Проведение Code Review
 
-1. Выбрать *Pull Request* для review.
-2. Проверить наличие ссылки `closes #НомерIssue`. Перейти к *Issue* и проверить требования к задаче. При отсутствии ссылки - вернуть *Pull Request* создателю, указав в *Review* требование добавить ссылку.
-3. Перейти к вкладке *Files changed* и при необходимости прокомментировать изменения. При необходимости изменений после комментария нажать на кнопку *Start a review*, при простом комментарии - нажать на *Add single comment*.
-4. После завершения review, нажать *Review changes*. Далее *Comment* - простое комментирование, не влияет на *Pull Request*; *Approve* - одобрение изменений, разрешает merge; *Request changes* - запрос изменений, запрещает merge.
-5. Если merge разрешен - нажать *Merge pull request*, *Confirm merge*, *Delete branch*.
+1. Выбрать *Pull Request* для review.  
+   ![click-pr](https://cloud.githubusercontent.com/assets/14141957/21720947/e867b8b8-d436-11e6-982a-3bec925e65d9.jpg)
+2. Проверить наличие ссылки `closes #НомерIssue`. Перейти к *Issue* и проверить требования к задаче. При отсутствии ссылки - вернуть *Pull Request* создателю, указав в *Review* требование добавить ссылку.  
+   ![goto-issue](https://cloud.githubusercontent.com/assets/14141957/21720927/e80f3760-d436-11e6-9cd1-11ecc8a96902.jpg)
+3. Перейти к вкладке *Files changed* и при необходимости прокомментировать изменения. При необходимости изменений после комментария нажать на кнопку *Start a review*, при простом комментарии - нажать на *Add single comment*.  
+   ![comment-pr](https://cloud.githubusercontent.com/assets/14141957/21720921/e7f51254-d436-11e6-88b8-f7e189728a10.jpg)
+4. После завершения review, нажать *Review changes*. Далее *Comment* - простое комментирование, не влияет на *Pull Request*; *Approve* - одобрение изменений, разрешает merge; *Request changes* - запрос изменений, запрещает merge.  
+   ![approve-pr](https://cloud.githubusercontent.com/assets/14141957/21720944/e850dbc0-d436-11e6-962d-e202e6ff6b0c.jpg)
+5. Если merge разрешен - нажать *Merge pull request*, *Confirm merge*, *Delete branch*.  
+   ![merge-pr](https://cloud.githubusercontent.com/assets/14141957/21720930/e815abf4-d436-11e6-8626-d6e9d6fecaa6.jpg)
+   ![confirm-merge-pr](https://cloud.githubusercontent.com/assets/14141957/21720923/e7fa2140-d436-11e6-9af8-48b53dd79a1c.jpg)
+   ![delete-branch](https://cloud.githubusercontent.com/assets/14141957/21720926/e7fe766e-d436-11e6-9a45-36ec14d328cf.jpg)
 6. Если merge запрещен - выбрать создателя в качестве *Assignee*.
 
 ## Исправление Pull Request-ов
