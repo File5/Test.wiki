@@ -48,7 +48,9 @@
    ![title-and-desc](https://cloud.githubusercontent.com/assets/14141957/21720940/e8473174-d436-11e6-9ec1-a2b0381dcb06.jpg)
 7. Убедиться в том, что тесты на Continuous Integration сервере **пройдены без ошибок**.  
    ![tests-pass](https://cloud.githubusercontent.com/assets/14141957/21720939/e84254c4-d436-11e6-9411-325758a8e79d.jpg)
-8. Переместить карточку на вкладке *Projects* в *Code Review*.  
+8. Переназначить *Pull Request* на другого участника.  
+   ![assign-pr](https://cloud.githubusercontent.com/assets/14141957/21720945/e8603516-d436-11e6-92dd-851d5f84812a.jpg)
+9. Переместить карточку на вкладке *Projects* в *Code Review*.  
    ![move-to-code-review](https://cloud.githubusercontent.com/assets/14141957/21720931/e8183c52-d436-11e6-9cb3-6e01e7ac37ed.jpg)
 
 При наличии решенных *Issue* в *Code Review* - удалить их карточки.  
