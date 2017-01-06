@@ -41,6 +41,7 @@
 4. В git клиенте создать ветку с названием `issues/issue-НомерIssue`. Номер Issue можно узнать из карточки на вкладке *Projects* или из *Issue*: он указан после символа `#`.  
    ![create-branch](https://cloud.githubusercontent.com/assets/14141957/21720925/e7fd9d3e-d436-11e6-8d60-707c20d9ca4f.jpg)
 5. Запушить изменения.  
+   ![commit-changes](https://cloud.githubusercontent.com/assets/14141957/21720924/e7fa4b5c-d436-11e6-9a53-b92d0fe8f8ed.jpg)
    ![push](https://cloud.githubusercontent.com/assets/14141957/21720934/e82dc45a-d436-11e6-9d61-95996ec81c5f.jpg)
 6. Создать *Pull Request*.  
    ![new-pr](https://cloud.githubusercontent.com/assets/14141957/21720933/e828cfe0-d436-11e6-9cf4-adf9cbfe194e.jpg)
